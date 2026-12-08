@@ -13,7 +13,7 @@ export const profile = {
   email: 'souravpandr@gmail.com',
   intro: 'I build scalable web applications, backend services, and RAG-based AI systems with Python, Node.js, React 19, and LLMs.',
   github: 'https://github.com/SOURAVi0001',
-  linkedin: 'https://www.linkedin.com/',
+  linkedin: 'https://www.linkedin.com/in/sourav-chdry',
   leetcode: 'https://leetcode.com/u/sourav_choudhary/',
   codechef: 'https://www.codechef.com/users/souravchoudhar',
   codeforces: 'https://codeforces.com/profile/one_unknown/',

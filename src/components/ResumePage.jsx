@@ -20,7 +20,7 @@ export default function ResumePage({ onBack }) {
             <span className="rs-sep">|</span>
             <a href="https://github.com/SOURAVi0001" target="_blank" rel="noreferrer">GitHub</a>
             <span className="rs-sep">|</span>
-            <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href="https://www.linkedin.com/in/sourav-chdry" target="_blank" rel="noreferrer">LinkedIn</a>
             <span className="rs-sep">|</span>
             <a href="https://leetcode.com/u/sourav_choudhary/" target="_blank" rel="noreferrer">LeetCode</a>
             <span className="rs-sep">|</span>
